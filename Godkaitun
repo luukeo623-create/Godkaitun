@@ -1,0 +1,69 @@
+repeat wait() until game:IsLoaded()
+
+getgenv().GodKaitun = {
+
+-- FARM
+AutoFarm = true,
+FarmSpeed = 0.8,
+BringMob = true,
+FarmAboveMob = true,
+
+-- QUEST
+AutoQuest = true,
+
+-- BELI SYSTEM
+AutoBuy = true,
+BuyWhenBeli = true,
+
+-- FRUIT
+AutoFruit = true,
+AutoPickupFruit = true,
+AutoRandomFruit = true,
+
+-- ITEMS
+AutoItem = true,
+
+-- SWORD
+Sword = {
+"Saber",
+"Rengoku",
+"Midnight Blade",
+"Soul Cane",
+"Gravity Cane",
+"Dragon Trident",
+"Buddy Sword",
+"Twin Hooks",
+"Canvander",
+"Hallow Scythe",
+"Yama",
+"Tushita",
+"True Triple Katana",
+"Cursed Dual Katana"
+},
+
+-- GUN
+Gun = {
+"Kabucha",
+"Acidum Rifle",
+"Serpent Bow",
+"Soul Guitar"
+},
+
+-- FIGHTING STYLE
+Melee = {
+"Superhuman",
+"Sharkman Karate",
+"Electric Claw",
+"Dragon Talon",
+"Godhuman"
+},
+
+-- BOSS
+AutoBoss = true,
+
+-- RACE (DISABLED)
+Race = false
+
+}
+
+loadstring(game:HttpGet("YOUR_SCRIPT_LINK_HERE"))()
